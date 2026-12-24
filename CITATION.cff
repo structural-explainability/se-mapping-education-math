@@ -37,7 +37,6 @@ keywords:
 
   # practices
   - cross-system-mapping
-  - atomic-competency-units
   - declarative-mapping
   - schema-validation
   - reproducible-artifacts

@@ -1,7 +1,7 @@
 # Scope
 
-This repository provides **bounded conformance examples** for applying Structural Explainability mapping rules
-to education standards across independent systems.
+This repository provides **bounded conformance examples** for applying
+Structural Explainability mapping rules to education standards across independent systems.
 
 ## Includes
 
